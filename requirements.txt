@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy
+pyarrow
+scikit-learn
+matplotlib
+mlxtend        # Apriori (itemsets, L3)
+datasketch     # MinHash (optional; sequences.py uses its own NumPy version)
+rapidfuzz      # fast edit distance (sequences, L5)
+tslearn        # DTW clustering (time series, L6)
+h5py           # silences a tslearn warning
+networkx       # PageRank, communities (networks, L7)
+streamlit      # demo app
+openpyxl       # Excel labeling sheet (Amazon transfer test)

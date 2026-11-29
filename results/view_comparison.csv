@@ -1,0 +1,14 @@
+setup,model,n_features,precision,recall,f1,pr_auc
+Star rating only,trees,1,0.1763,0.6735,0.2794,0.1885
+Itemsets (L3),trees,10,0.1756,0.937,0.2958,0.1763
+Vectors (L4),trees,4,0.2109,0.5636,0.307,0.2243
+Sequences (L5),trees,8,0.184,0.542,0.2748,0.2022
+Time series (L6),trees,7,0.2493,0.4128,0.3109,0.2482
+Network (L7),trees,16,0.3034,0.6659,0.4169,0.362
+All views (logistic regression),logreg,46,0.3301,0.5982,0.4255,0.364
+All views,trees,46,0.3662,0.6187,0.4601,0.4286
+All minus Itemsets (L3),trees,36,0.3598,0.6244,0.4565,0.4263
+All minus Vectors (L4),trees,42,0.3575,0.618,0.453,0.4219
+All minus Sequences (L5),trees,38,0.3693,0.5928,0.4551,0.423
+All minus Time series (L6),trees,39,0.3422,0.6282,0.4431,0.3988
+All minus Network (L7),trees,30,0.2884,0.5588,0.3805,0.3304
